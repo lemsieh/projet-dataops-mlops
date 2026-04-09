@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+
+# LaTeX auxiliaire
+docs/*.aux
+docs/*.log
+docs/*.nav
+docs/*.out
+docs/*.snm
+docs/*.toc
+docs/*.bbl
+docs/*.blg
+docs/*.synctex.gz
+docs/*.fdb_latexmk
+docs/*.fls
+docs/
+taches/
+guide_demarrage.md
+README.md
+
+# MLflow
+mlruns/
+
+# Airflow
+airflow/logs/
+airflow/plugins/
+
+# Docker
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
