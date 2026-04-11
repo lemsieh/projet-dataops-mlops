@@ -106,6 +106,7 @@ services:
     volumes:
       - ./mlruns:/mlruns
 
+# Ajouter la partie visualisation par Aziz oumouacha
   grafana:
     image: grafana/grafana:10.0.3
     ports:
